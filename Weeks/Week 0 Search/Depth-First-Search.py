@@ -1,7 +1,6 @@
 #### Depth-First Search (DFS) Algorithm Implementation
-#### Breadth-First Search (BFS) Algorithm Implementation
 
-#### FIFO / BFS 
+#### LIFO / DFS
 
 import sys
 
